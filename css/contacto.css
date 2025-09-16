@@ -1,0 +1,115 @@
+form{
+	width:auto;
+	border:5px solid gray;
+	max-width:450px;
+	margin:20px auto;
+	padding:20px;		
+}
+iframe{
+	width:100%;
+	max-width: 100%;
+	margin:auto;
+	display:block;
+}
+label{
+	font-size:14px;/*tamaño de ltra*/
+	font-family:arial;/*tipo de letra*/
+	display:block;
+	font-weight:bold;/*letra en negrilla*/
+}
+input, textarea{
+	margin-bottom:20px;
+	width:100%;
+	padding:10px;
+	box-sizing:border-box;
+	border:1px solid #3498db;
+	font-family:arial;
+	background:#f0f3f4;
+	border-radius:5px;
+}
+input:focus, textarea:focus{
+	border: 1px solid #3498db;
+}
+textarea{
+	resize:vertical
+}
+/*ESTILO AL BOTON*/
+.boton{
+	width:100%;
+	background:#87888a;
+	color:#fff;
+	font-size:16px;
+	font-family: Arial;
+	font-weight:bold;
+	cursor: pointer;
+}
+/*ANIMACION AL BOTON*/
+.boton:hover{
+	background:#c4cac8;
+}
+footer{
+	background:#262727;
+	color:#fff;
+	clear:both;
+	padding:10px 0px;
+	text-align:center;
+	font-size:20px;
+}
+.slider {
+	width:100%; /*ancho del slide*/
+	height:auto; /*alto del slide*/
+	margin:auto; /*margen del slide*/
+	overflow:hidden; /*oculta las imagenes por fuera, coloca las imagenes una tras de otra*/
+	
+}
+.slider ul {
+	display:flex; /*coloca las imagenes de forma horizontal*/
+	padding:0; /*quita el borde interno de la imagen*/
+	width:400%; /* espacio del ul para el recorrido de la imagen*/
+	animation:cambio 20s infinite alternate linear; /*crea la animacion*/
+	
+}
+.slider li {
+	width:100%; /*ancho de cada li*/
+	list-style:none; /*quita el estilo de la lista, los puntos del li*/
+	
+}
+.slider img {
+	width:100%; /*ancho de la imagen*/
+}
+
+ /*las paradas del slide, el cambio de cada imagen es de 4 segundos*/
+@keyframes cambio {
+	0%  {margin-left: 0;}
+	20% {margin-left: 0;}
+	
+	25% {margin-left: -100%;}
+	45% {margin-left: -100%;}
+	
+	50% {margin-left: -200%;}
+	70% {margin-left: -200%;}
+	
+	75% {margin-left: -300%;}
+	100%{margin-left: -300%;} 
+	
+}
+.info a{
+	color:#fff;
+	text-decoration:none; /*quita subrayado a la letra*/
+	background:#3088e0;
+	padding:16px 37px;
+	display:inline-block;
+	border-radius:50px;
+	text-align:center;
+}
+
+.txt-contact {
+	text-align: center;
+	font-weight: bold;
+	font-size: 30px;
+	background-image: url('imagenes\5889062-uhd_2560_1440_25fps.mp4');
+}
+
+.banner {
+	background-image: url('imagenes\5889062-uhd_2560_1440_25fps.mp4');
+}

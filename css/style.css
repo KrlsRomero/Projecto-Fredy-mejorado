@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+/* body styles removed because the ruleset was empty */
+
+.moveup {
+    display: flex;
+    justify-content: flex-end;
+    margin: 2rem 2rem 0 0;
+}
+
+.arrow-up {
+    transition: box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-radius: 50%;
+}
+
+.arrow-up:hover {
+    box-shadow: 0 4px 16px rgba(83,114,240,0.15);
+    background: #dde4ff;
+}
+
+
+/* .arrow-up:hover {
+    background-color: #ccc; 
+}
+
+/* Styles men */
+/* Colecciones grid */
+.grid-coleccion {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.grid-coleccion img {
+    width: 100%;
+    max-width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    background: #fff;
+    margin: 0 auto;
+    display: block;
+    transition: transform 0.2s;
+}
+
+.grid-coleccion img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 4px 24px rgba(83,114,240,0.13);
+}
+
+.coleccion h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #5372F0;
+    margin-bottom: 1rem;
+    text-align: center;
+    letter-spacing: 0.03em;
+}
+
+.coleccion {
+    margin: 0 auto 3rem auto;
+    max-width: 1200px;
+    padding: 0 1rem;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 0 1rem 0;
+    font-size: 1rem;
+    margin-top: 3rem;
+    letter-spacing: 0.02em;
+}
+
+footer a, footer p {
+    color: #fff;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .grid-coleccion {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 1rem;
+    }
+    .grid-coleccion img {
+        max-width: 180px;
+        height: 180px;
+    }
+    .coleccion h2 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .coleccion {
+        padding: 0 0.5rem;
+    }
+    .grid-coleccion {
+        gap: 0.5rem;
+    }
+    .grid-coleccion img {
+        max-width: 120px;
+        height: 120px;
+    }
+    .moveup {
+        margin: 1rem 1rem 0 0;
+    }
+    footer {
+        font-size: 0.9rem;
+        padding: 1rem 0 0.5rem 0;
+    }
+}

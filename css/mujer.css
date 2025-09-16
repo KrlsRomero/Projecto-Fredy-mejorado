@@ -1,0 +1,58 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	font-family:sans-serif;
+}
+.banner{
+	width:100%;
+	height:600px;
+	animation:banner 10s infinite linear alternate;
+	/*animacion que dura 10 segundos*/
+	background-size:100% 100%; /*ajusta las imagenes*/
+	position:relative;
+	display:flex; /*para que la caja sea flexible*/
+	justify-content:center; /* para que quede centrado de manera horizontal*/
+	align-items:center; /*para que quede centrado de manera vertical*/
+}
+@keyframes banner{ /*coloca imagenes y da el cambio*/
+	0%,20%{
+	background-image: url("imagenes/estanteria.jpg");
+}
+	25%,45%{
+	background-image: url("imagenes/store.jpg");
+}
+	50%,70%{
+	background-image: url("imagenes/clothing.jpg");
+}
+	75%,100%{
+	background-image: url("imagenes/vitrina.png");
+}
+}	
+.info{
+	z-index:1; /*para que los contenedores esten encima de la capa, osea para que se vean las letras encima de la imagen*/
+	width:100%;
+	max-width:550px;
+	text-align:center;
+}
+.info h1{
+	color:#fff;
+	font-size:45px;
+	margin-bottom:20px;
+	letter-spacing:1px;/*espaciado de la letra*/
+}
+.info p{
+	color:#fff;
+	font-size:25px; 
+	line-height:1.7; /*espaciado en cada linea*/
+	margin-bottom:30px; /*margen del boton*/
+}
+.info a{
+	color:#fff;
+	text-decoration:none; /*quita subrayado a la letra*/
+	background:#3088e0;
+	padding:16px 37px;
+	display:inline-block;
+	border-radius:50px;
+	text-align:center;
+}
